@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="viridian">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pragya Verma | Full-Stack Java &amp; React Engineer</title>
+  <meta name="description" content="Portfolio of Pragya Verma, a Full-Stack Java and React Engineer building Spring Boot REST APIs, MySQL backends, and responsive web interfaces.">
+  <meta name="theme-color" content="#0F6B52">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,600;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand-wordmark" id="brand-wordmark">Pragya Verma</a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <ul class="nav-list" id="desktop-nav-list"></ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn-primary header-cta">Start a conversation</a>
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span class="menu-line" aria-hidden="true"></span>
+          <span class="menu-line" aria-hidden="true"></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <div class="container mobile-drawer-inner">
+        <ul class="mobile-nav-list" id="mobile-nav-list"></ul>
+        <a href="#contact" class="btn-primary mobile-cta" data-close-drawer>Start a conversation</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="hero-backdrop" aria-hidden="true">
+        <div class="hero-grid"></div>
+        <div class="hero-spotlight"></div>
+        <canvas class="hero-canvas" id="hero-canvas"></canvas>
+      </div>
+
+      <div class="container hero-stage">
+        <div class="hero-lead">
+          <h1 class="hero-title" id="hero-title">Full-stack systems built with clarity and craft.</h1>
+          <p class="hero-subtitle" id="hero-subtitle">Pragya Verma designs React interfaces and Spring Boot REST APIs backed by MySQL, turning business workflows into dependable web software.</p>
+
+          <div class="hero-action-row">
+            <a href="#architecture" class="btn-primary" id="hero-primary-cta">Inspect live systems</a>
+            <div class="hero-signature">
+              <svg class="signature-mark" width="36" height="36" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+                <rect x="1" y="1" width="34" height="34" rx="8" stroke="currentColor" stroke-width="1.5"/>
+                <path d="M10 25V11H16.2C18.7 11 20.2 12.4 20.2 14.6C20.2 16.8 18.7 18.2 16.2 18.2H12.8V25H10ZM12.8 15.8H16C17.1 15.8 17.7 15.3 17.7 14.6C17.7 13.8 17.1 13.3 16 13.3H12.8V15.8Z" fill="currentColor"/>
+                <path d="M22.2 11L25.4 21.4L28.6 11H31.2L26.7 25H24.1L19.6 11H22.2Z" fill="currentColor"/>
+              </svg>
+              <span class="signature-text" id="availability-text">Indore &amp; Pune, India · Open to Full-Stack Java &amp; React roles</span>
+            </div>
+          </div>
+        </div>
+
+        <section class="architecture-workbench" id="architecture" aria-labelledby="architecture-heading">
+          <div class="workbench-header">
+            <div class="workbench-intro">
+              <h2 class="section-heading" id="architecture-heading">Interactive system architecture</h2>
+              <p class="workbench-summary" id="topology-summary"></p>
+            </div>
+
+            <div class="segmented-control" id="topology-switcher" role="tablist" aria-label="Select system architecture"></div>
+          </div>
+
+          <div class="flow-diagram" id="topology-nodes" role="tablist" aria-label="Inspect architecture layer"></div>
+
+          <div class="inspector-panel" id="node-inspector" role="tabpanel" aria-live="polite">
+            <div class="inspector-copy">
+              <p class="inspector-layer" id="inspector-layer"></p>
+              <h3 class="inspector-title" id="inspector-title"></h3>
+              <p class="inspector-detail" id="inspector-detail"></p>
+            </div>
+            <div class="inspector-meta">
+              <p class="inspector-specs" id="inspector-specs"></p>
+              <a href="https://github.com/Pragya-Verma2" target="_blank" rel="noopener noreferrer" class="text-link" id="topology-repo-link">View repository on GitHub</a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </section>
+
+    <section class="section work-section" id="work" aria-labelledby="work-heading">
+      <div class="container">
+        <div class="section-header-row">
+          <div class="section-title-group">
+            <h2 class="section-heading" id="work-heading">Systems built from database to browser</h2>
+            <p class="section-copy">Selected full-stack Java platforms, Spring Boot services, and responsive React storefronts shipped across coursework, internships, and public repositories.</p>
+          </div>
+
+          <div class="segmented-control" id="project-filters" role="radiogroup" aria-label="Filter projects by discipline">
+            <button type="button" class="segment-item is-active" role="radio" aria-checked="true" data-filter="all">All</button>
+            <button type="button" class="segment-item" role="radio" aria-checked="false" data-filter="fullstack">Full-Stack</button>
+            <button type="button" class="segment-item" role="radio" aria-checked="false" data-filter="java">Java Systems</button>
+            <button type="button" class="segment-item" role="radio" aria-checked="false" data-filter="frontend">Frontend UI</button>
+          </div>
+        </div>
+
+        <div class="projects-grid" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <section class="section experience-section" id="experience" aria-labelledby="experience-heading">
+      <div class="container">
+        <div class="section-title-group">
+          <h2 class="section-heading" id="experience-heading">Engineering depth across stack and delivery</h2>
+          <p class="section-copy">Hands-on full-stack training in enterprise Java alongside frontend internship experience shipping responsive React and semantic web interfaces.</p>
+        </div>
+
+        <div class="capabilities-grid" id="capabilities-grid"></div>
+
+        <div class="ledger-layout">
+          <div class="ledger-column">
+            <h3 class="ledger-heading">Experience and education</h3>
+            <div class="timeline-list" id="experience-list"></div>
+          </div>
+
+          <aside class="certifications-column" aria-labelledby="certifications-heading">
+            <h3 class="ledger-heading" id="certifications-heading">Certifications and training</h3>
+            <div class="certifications-list" id="certifications-list"></div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div class="contact-intro">
+          <h2 class="section-heading" id="contact-heading">Start a conversation</h2>
+          <p class="section-copy">Available for Full-Stack Java, Spring Boot, and React engineering roles or focused product builds. Send a brief note or reach out directly via email and GitHub.</p>
+
+          <dl class="contact-details">
+            <div class="contact-detail-row">
+              <dt>Email</dt>
+              <dd><a href="mailto:pragyagurjar23@gmail.com" class="text-link" id="contact-email-link">pragyagurjar23@gmail.com</a></dd>
+            </div>
+            <div class="contact-detail-row">
+              <dt>GitHub</dt>
+              <dd><a href="https://github.com/Pragya-Verma2" target="_blank" rel="noopener noreferrer" class="text-link" id="contact-github-link">github.com/Pragya-Verma2</a></dd>
+            </div>
+            <div class="contact-detail-row" id="contact-linkedin-row" hidden>
+              <dt>LinkedIn</dt>
+              <dd><a href="#" target="_blank" rel="noopener noreferrer" class="text-link" id="contact-linkedin-link">LinkedIn profile</a></dd>
+            </div>
+            <div class="contact-detail-row">
+              <dt>Location</dt>
+              <dd id="contact-location">Indore &amp; Pune, India</dd>
+            </div>
+          </dl>
+        </div>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-field">
+            <label for="sender-name">Your name</label>
+            <input type="text" id="sender-name" name="name" autocomplete="name" required placeholder="Ananya Sharma">
+          </div>
+
+          <div class="form-field">
+            <label for="sender-email">Email address</label>
+            <input type="email" id="sender-email" name="email" autocomplete="email" required placeholder="ananya@company.com">
+          </div>
+
+          <div class="form-field">
+            <label for="sender-message">Role or project details</label>
+            <textarea id="sender-message" name="message" rows="4" required placeholder="Share details about the engineering role, team stack, or web project timeline."></textarea>
+          </div>
+
+          <div class="form-footer">
+            <button type="submit" class="btn-primary" id="contact-submit">Send message</button>
+            <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p class="footer-brand" id="footer-brand">Pragya Verma · Full-Stack Java &amp; React Engineer</p>
+      <div class="footer-links">
+        <a href="https://github.com/Pragya-Verma2" target="_blank" rel="noopener noreferrer" class="text-link" id="footer-github">GitHub</a>
+        <a href="mailto:pragyagurjar23@gmail.com" class="text-link" id="footer-email">Email</a>
+        <span class="footer-year">© 2026</span>
+      </div>
+    </div>
+  </footer>
+
+  <aside class="theme-dock" id="theme-dock" aria-label="Theme preview dock" hidden>
+    <span class="theme-dock-label">Theme</span>
+    <div class="theme-swatches" id="theme-swatches" role="radiogroup" aria-label="Switch color theme"></div>
+  </aside>
+
+  <script src="js/config.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
